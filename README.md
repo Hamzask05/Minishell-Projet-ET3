@@ -1,9 +1,9 @@
 # Mini-Shell — SERRAJ Mehdi & SKALI Hamza — ET3
 
 ![Mini-Shell - Projet Polytech ET3](https://github.com/user-attachments/assets/882bcc0b-7509-448f-9f72-9fb3e27bcad9)
+> **In English:** a small Unix shell written in C. It runs programs, chains them with pipes, redirects their input and output, and manages background jobs. Operating systems course, team of two. The rest of this page is in French.
+
 ---
-
-
 
 ## Vidéo Démonstration
 
@@ -19,7 +19,7 @@ Nous avons également ajouté des **fonctionnalités bonus** pour explorer davan
 
 **Compilation et exécution :**
 ```bash
-gcc -Wall -o minishell v2.c
+gcc -Wall -o minishell minishell_final.c
 ./minishell
 ```
 
